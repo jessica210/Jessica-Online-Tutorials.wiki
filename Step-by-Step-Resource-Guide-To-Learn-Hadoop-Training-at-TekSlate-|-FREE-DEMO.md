@@ -6,15 +6,25 @@
 -Flexible Timings
 
 -Certified & Industry Experts Trainers
+
 -Multiple Training Delivery Models
+
 -Customize Course
+
 -24/7 Support
+
 -Hands On Experience
+
 -Real Time Use Cases
+
 -Q&A with Trainers
+
 -Small Batches (1to5)
+
 -Flexible Payments
+
 -Job Support
+
 -Placement Assistance
 
 # **About TekSlate:**
