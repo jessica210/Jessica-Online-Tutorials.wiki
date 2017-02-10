@@ -1,4 +1,4 @@
-http://d2pkmwbral2204.cloudfront.net/wp-content/uploads/2014/11/informatica-online-training.png
+![](http://d2pkmwbral2204.cloudfront.net/wp-content/uploads/2014/11/informatica-online-training.png)
 # **About Informatica:**
 
 Informatica is a ETL tool provided by 'Informatica Corporation', it is used for Extraction, Transformation and Load process for all types of databases. Now a day’s Informatica is also being used as an Integration tool and it is Service Oriented Architecture. Informatica is an easy tool to use. It has got a simple visual interface like forms in visual basic. Informatica can communicate with all major data sources (mainframe/RDBMS/Flat Files/XML/VSM/SAP etc) and can move/transform data between them.
