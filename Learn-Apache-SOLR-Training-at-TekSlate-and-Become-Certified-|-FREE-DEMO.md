@@ -1,6 +1,6 @@
 ![](http://d2pkmwbral2204.cloudfront.net/wp-content/uploads/2014/11/apache-solr-online-training.png)
 # **About Apache SOLR:**
-Solr is an open source enterprise search platform, written in Java, from the Apache Lucene project. Its major features include full-text search, hit highlighting, faceted search, real-time indexing, dynamic clustering, database integration, NoSQL features and rich document (e.g., Word, PDF) handling.
+[Apache Solr](http://tekslate.com/apache-solr-training/) is an open source enterprise search platform, written in Java, from the Apache Lucene project. Its major features include full-text search, hit highlighting, faceted search, real-time indexing, dynamic clustering, database integration, NoSQL features and rich document (e.g., Word, PDF) handling.
 
 # **Key Features:**
 -Flexible Timings
@@ -21,7 +21,6 @@ Solr is an open source enterprise search platform, written in Java, from the Apa
 
 # **For Free Demo Please Contact:**
 USA: +1-973 9105 725; INDIA: +91-905 294 3388
-Url: http://tekslate.com/apache-solr-training/
 Email: info@tekslate.com
 Website: http://tekslate.com/
 
